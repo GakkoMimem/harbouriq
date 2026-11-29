@@ -50,12 +50,6 @@ flowchart LR
 | **Knowledge assistant** | Source-linked excerpts, evidence retrieval and abstention when unsupported |
 | **Activity & sources** | Audit history, public research references and demo reset |
 
-## What makes v1.1 different
-
-Document processing is visualised through replayable lifecycle animations and an animated analysis trace that reveals actual local engine results. Metrics respond to changes in the archive, while smooth transitions and reduced-motion support keep the interface usable.
-
-![Document classification and analysis](assets/intake.png)
-
 ## Try the 90-second walkthrough
 
 1. Open **Overview** and explore the animated document lifecycle.
