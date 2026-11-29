@@ -18,7 +18,7 @@ An independent proof of concept for information management in the Norwegian ener
 
 </div>
 
-[![HarbourIQ — interactive archive overview](preview.png)](https://gakkomimem.github.io/harbouriq/)
+[![HarbourIQ — interactive archive overview](assets/preview.png)](https://gakkomimem.github.io/harbouriq/)
 
 ## The idea
 
@@ -54,7 +54,7 @@ flowchart LR
 
 Document processing is visualised through replayable lifecycle animations and an animated analysis trace that reveals actual local engine results. Metrics respond to changes in the archive, while smooth transitions and reduced-motion support keep the interface usable.
 
-![Document classification and analysis](intake.png)
+![Document classification and analysis](assets/intake.png)
 
 ## Try the 90-second walkthrough
 
@@ -84,20 +84,22 @@ A self-contained browser application, with no server, API key or build step requ
 
 - Release validation: 14 engine checks and 12 grouped Chromium browser checks reported as passed.
 - Responsive layout, keyboard navigation and reduced-motion support.
-- Reproducible tests: [engine](test-engine.cjs) and [browser](test-browser.py).
+- Reproducible tests: [engine](tests/test-engine.cjs) and [browser](tests/test-browser.py).
 - For local use, open [index.html](index.html) in a browser or run the following from the cloned repository:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Visit `http://localhost:8000`. See the [technical documentation](TECHNICAL.md) for testing instructions and implementation details.
+Visit `http://localhost:8000`. For validation, run `node tests/test-engine.cjs` or `python3 tests/test-browser.py` (requires Python Playwright and installed Chromium). The extracted engine in `tests/` is checked against the embedded application engine. Browser tests use `set_content`; hosted reload persistence was not part of the automated checks. All state is local to the browser when localStorage is available. No formal WCAG audit has been performed.
+
+[View mobile layout](assets/mobile.png).
 
 ## Research & scope
 
 Inspired by publicly available information from [Harbour Energy Norway](https://www.harbourenergy.com/what-we-do/norway/), the [Information Systems internship description](https://careers.harbourenergy.com/job/Stavanger-Summer-Job-Information-Systems-%28Data-%26-Digital%29/1376923955/) and [Microsoft Purview retention concepts](https://learn.microsoft.com/en-us/purview/retention).
 
-All internal records, metrics and policy assumptions are synthetic. The classifier and assistant are deterministic, not connected to an LLM. Intake uses text transcriptions rather than OCR. There is no live SharePoint, Copilot or enterprise identity integration. This is not a production compliance system. The release tests did not verify hosted-page persistence or live deployment.
+All internal records, metrics and policy assumptions are synthetic. The classifier and assistant are deterministic, not connected to an LLM. Intake uses text transcriptions rather than OCR. There is no live SharePoint, Copilot or enterprise identity integration. This is not a production compliance system. The release tests did not verify hosted-page persistence. Never import real confidential or personal information. Actual enterprise deployment would require identity and permissions-aware retrieval, approved retention policies and integration testing.
 
 ---
 
@@ -108,6 +110,6 @@ Business, Economics & Data Science · Norwegian School of Economics (NHH)
 
 Independent portfolio project · Not affiliated with or endorsed by Harbour Energy
 
-[Launch HarbourIQ v1.1](https://gakkomimem.github.io/harbouriq/) · [Technical documentation](TECHNICAL.md)
+[Launch HarbourIQ v1.1](https://gakkomimem.github.io/harbouriq/)
 
 </div>
