@@ -6,8 +6,8 @@
 
 **From scattered records to trusted information.**
 
-[![Launch interactive demo](https://img.shields.io/badge/Launch_interactive_demo-073861?style=for-the-badge)](https://gakkomimem.github.io/harbouriq/HarbourIQ_v1_1/)
-[![Source code](https://img.shields.io/badge/Explore_source-24292f?style=for-the-badge&logo=github)](HarbourIQ_v1_1/)
+[![Launch interactive demo](https://img.shields.io/badge/Launch_interactive_demo-073861?style=for-the-badge)](https://gakkomimem.github.io/harbouriq/)
+[![Source code](https://img.shields.io/badge/Explore_source-24292f?style=for-the-badge&logo=github)](https://github.com/GakkoMimem/harbouriq)
 
 ![Version](https://img.shields.io/badge/version-1.1-087c78)
 ![Platform](https://img.shields.io/badge/platform-browser-426b89)
@@ -18,7 +18,7 @@ An independent proof of concept for information management in the Norwegian ener
 
 </div>
 
-[![HarbourIQ — interactive archive overview](HarbourIQ_v1_1/preview.png)](https://gakkomimem.github.io/harbouriq/HarbourIQ_v1_1/)
+[![HarbourIQ — interactive archive overview](preview.png)](https://gakkomimem.github.io/harbouriq/)
 
 ## The idea
 
@@ -54,7 +54,7 @@ flowchart LR
 
 Document processing is visualised through replayable lifecycle animations and an animated analysis trace that reveals actual local engine results. Metrics respond to changes in the archive, while smooth transitions and reduced-motion support keep the interface usable.
 
-![Document classification and analysis](HarbourIQ_v1_1/intake.png)
+![Document classification and analysis](intake.png)
 
 ## Try the 90-second walkthrough
 
@@ -84,15 +84,14 @@ A self-contained browser application, with no server, API key or build step requ
 
 - Release validation: 14 engine checks and 12 grouped Chromium browser checks reported as passed.
 - Responsive layout, keyboard navigation and reduced-motion support.
-- Reproducible tests: [engine](HarbourIQ_v1_1/test-engine.cjs) and [browser](HarbourIQ_v1_1/test-browser.py).
-- For local use, open [index.html](HarbourIQ_v1_1/index.html) in a browser or run the following from the cloned repository:
+- Reproducible tests: [engine](test-engine.cjs) and [browser](test-browser.py).
+- For local use, open [index.html](index.html) in a browser or run the following from the cloned repository:
 
 ```bash
-cd HarbourIQ_v1_1
 python3 -m http.server 8000
 ```
 
-Visit `http://localhost:8000`. See the [technical documentation](HarbourIQ_v1_1/README.md) for testing instructions and implementation details.
+Visit `http://localhost:8000`. See the [technical documentation](TECHNICAL.md) for testing instructions and implementation details.
 
 ## Research & scope
 
@@ -109,6 +108,6 @@ Business, Economics & Data Science · Norwegian School of Economics (NHH)
 
 Independent portfolio project · Not affiliated with or endorsed by Harbour Energy
 
-[Launch HarbourIQ v1.1](https://gakkomimem.github.io/harbouriq/HarbourIQ_v1_1/) · [Technical documentation](HarbourIQ_v1_1/README.md)
+[Launch HarbourIQ v1.1](https://gakkomimem.github.io/harbouriq/) · [Technical documentation](TECHNICAL.md)
 
 </div>

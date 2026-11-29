@@ -12,7 +12,7 @@ The original V1 layout, data and engine are preserved. The overview introduces a
 
 ## Try it
 
-[Launch HarbourIQ v1.1](https://gakkomimem.github.io/harbouriq/) once GitHub Pages is enabled.
+[Launch HarbourIQ v1.1](https://gakkomimem.github.io/harbouriq/) .
 
 Open `index.html` in a modern browser. No installation, network connection, credentials, API keys, or build process is required. For reliable local persistence, serve the folder over HTTP (`python3 -m http.server 8000`) and open `http://localhost:8000`. Use Activity & sources → Reset demo data to restore the initial scenario. All document contents and metadata are fictional; never import real confidential or personal information.
 
@@ -54,4 +54,4 @@ The archive, ownership, dates, holds, documents and policy assumptions are synth
 
 ## Publish with GitHub Pages
 
-Create a repository named `harbouriq`, upload the files from this folder to its root, and enable Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The portable `index.html` is the entry point. No workflow or dependencies required.
+The application is located at the repository root. GitHub Pages publishes from Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The portable `index.html` is the entry point. No workflow or dependencies required.
